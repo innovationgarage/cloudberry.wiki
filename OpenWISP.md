@@ -1,0 +1,12 @@
+Python library docs: https://media.readthedocs.org/pdf/netjsonconfig/stable/netjsonconfig.pdf
+http://netjsonconfig.openwisp.org/en/stable/general/basics.html
+Data model specification: https://github.com/netjson/netjson
+http://netjson.org/docs/index.html
+
+https://groups.google.com/forum/#!topic/openwisp/2FrA7tyOe_I
+http://netjson.org/rfc.html#rfc.section.5
+http://netjsonconfig.openwisp.org/en/stable/backends/openwrt.html#all-the-other-settings
+
+The django-netjsonconfig UI is implemented using https://github.com/jdorn/json-editor/ which generates a UI directly from the json-schema. The json-schema is provided by a "back-end" python module, registered in the django settings.py under BACKENDS.
+
+A slightly extended schema for netjson supporting the basic firewall and forwarding rules we need: https://github.com/innovationgarage/cloudberry-netjson/
