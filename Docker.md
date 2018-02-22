@@ -17,3 +17,9 @@ Inbside the machine (might have to run on startup to recreate it, seems to disap
     mkdir /dev/net
     mknod /dev/net/tun c 10 200
 
+## Start the firewall
+
+    cd /etc/rc.d;
+    ln -s ../init.d/firewall S19firewall
+
+Configure zones with "device", not "network". Do not start /etc/init.d/network, see the following issue with netifd inside docker dropping ipnumber & route: https://forum.lede-project.org/t/netifd-inside-docker/11867/3
