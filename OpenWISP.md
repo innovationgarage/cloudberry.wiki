@@ -10,3 +10,9 @@ http://netjsonconfig.openwisp.org/en/stable/backends/openwrt.html#all-the-other-
 The django-netjsonconfig UI is implemented using https://github.com/jdorn/json-editor/ which generates a UI directly from the json-schema. The json-schema is provided by a "back-end" python module, registered in the django settings.py under BACKENDS.
 
 A slightly extended schema for netjson supporting the basic firewall and forwarding rules we need: https://github.com/innovationgarage/cloudberry-netjson/
+
+# Tweaks
+## HTTP instead of HTTPS
+Hack to have OpenWISP work over http instead of https for dev:
+
+Edit /usr/sbin/openwisp_config and remove " --capath $CAPATH" from FETCH_COMMAND
