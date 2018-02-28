@@ -1,4 +1,7 @@
 # Packages
+
+Build instructions: https://wiki.openwrt.org/doc/howto/build
+
 ## LEDE v. 17 for RPi:
 
 Packages: http://192.168.1.194/openwrt/
