@@ -2,10 +2,17 @@
 
 Build instructions: https://wiki.openwrt.org/doc/howto/build
 
-## LEDE v. 17 for RPi:
+## LEDE v. 17
 
-Packages: http://192.168.1.194/openwrt/
-SD-card image: http://192.168.1.194/openwrt/targets/brcm2708/bcm2708/lede-brcm2708-bcm2708-rpi-ext4-sdcard.img 
+Build key: http://openwrt.innovationgarage.no/key-build.pub
+
+### For RPi 1 B+:
+Packages: http://openwrt.innovationgarage.no/packages/arm_arm1176jzf-s_vfp
+SD-card image: http://openwrt.innovationgarage.no/targets/brcm2708/bcm2708/lede-brcm2708-bcm2708-rpi-ext4-sdcard.img 
+
+### For RPi 2 B
+Packages: http://openwrt.innovationgarage.no/packages/arm_cortex-a7_neon-vfpv4/
+SD-car image: http://openwrt.innovationgarage.no/targets/brcm2708/bcm2709/lede-brcm2708-bcm2709-rpi-2-ext4-sdcard.img.gz
 
 Note: The image is to be written directly to the card device, not to a single partition, as it contains two partitions. You should resize partition 2 (an ext4 filesystem) after writing the image to utilize the full size of the card.
 
