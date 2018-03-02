@@ -7,7 +7,12 @@ This docker image is based on [oskarirauta/lede-docker](https://hub.docker.com/r
 # How to run the image
 From https://github.com/kylemanna/docker-openvpn/issues/39
 
-    docker --cap-add=NET_ADMIN --expose=1194
+    docker run -d \
+      --cap-add=NET_ADMIN --expose=1194 \
+      -e OPENWISP_URL=http://openwisp.innovationgarage.tech/cloudberry \
+      -e OPENWISP_UUID=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \
+      -e OPENWISP_KEY=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \
+      cloudberry-lede-openwisp-docker:latest
 
 # Bug workarounds
 ## /dev/net/tun does not exist
