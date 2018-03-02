@@ -2,7 +2,9 @@
 ## LEDE 17
 Image: https://hub.docker.com/r/oskarirauta/lede-docker/
 
-This docker image can run OpenWISP (configure just as described inhttps://github.com/Dualog/garage-cloudberry/issues/4 )
+This docker image can run OpenWISP (configure just as described in https://github.com/Dualog/garage-cloudberry/issues/4 )
+
+A thin wrapper around the above image to automate OpenWISP configuration: https://github.com/innovationgarage/cloudberry-lede-openwisp-docker
 
 # How to run the image
 From https://github.com/kylemanna/docker-openvpn/issues/39
