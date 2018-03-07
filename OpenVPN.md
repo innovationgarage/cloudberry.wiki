@@ -41,3 +41,7 @@ UCI firewall config
 From https://community.openvpn.net/openvpn/wiki/GettingStartedwithOVPN
 
     openssl dhparam -out dh2048.pem 2048 
+
+# Routing
+
+We need to figure out how to set push routes and iroutes in openwisp: https://secure-computing.net/wiki/index.php/OpenVPN/Routing
