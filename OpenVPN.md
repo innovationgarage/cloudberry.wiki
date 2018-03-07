@@ -45,4 +45,7 @@ From https://community.openvpn.net/openvpn/wiki/GettingStartedwithOVPN
 
 # Routing
 
-We need to figure out how to set push routes and iroutes in openwisp: https://secure-computing.net/wiki/index.php/OpenVPN/Routing
+
+We need to push routes and set iroutes as detailed [here](https://secure-computing.net/wiki/index.php/OpenVPN/Routing) and [here](https://wiki.openwrt.org/doc/howto/vpn.openvpn).
+
+iroutes must be set in a client-configuration-directory, keyed by the CN of the client, see [here](https://openvpn.net/index.php/open-source/documentation/howto.html). How to do this in OpenWRT with UCI is detailed [here](https://forum.openwrt.org/viewtopic.php?id=55133). Note: Extra attributes on the openvpn object in netjson are correctly translated to UCI entries, so setting e.g. "push" and "client-config-dir" is easy.
