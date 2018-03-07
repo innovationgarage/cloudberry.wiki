@@ -35,6 +35,7 @@ UCI firewall config
             option forward 'ACCEPT'
             option masq '1'
 
+Note: When generating client certificates, CN _must_ be set!
 
 # Generating Diffie-Hellman prameters for the server
 
