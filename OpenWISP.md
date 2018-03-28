@@ -3,7 +3,7 @@
     opkg update
     opkg install openwisp-config-openssl
 
-* Delete /etc/config/{firewall,network,openvpn}
+* Delete /etc/config/{firewall,openvpn}
 * Edit /etc/config/openwisp and set the base url, key and uuid
 * Run /etc/init.d/openwisp_config restart
 * Check that everything is well with logread and ifconfig (you should have a tun0 device)
