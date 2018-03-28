@@ -16,6 +16,16 @@ Slightly extended schema for netjson supporting the basic firewall and forwardin
 
 Django project using these apps: https://github.com/innovationgarage/cloudberry-djangoproject
 
+# Client side setup under OpenWRT
+
+    opkg update
+    opkg install openwisp-config-openssl
+
+* Delete /etc/config/{firewall,network,openvpn}
+* Edit /etc/config/openwisp and set the base url, key and uuid
+* Run /etc/init.d/openwisp_config restart
+* Check that everything is well with logread and ifconfig (you should have a tun0 device)
+
 # Tweaks
 ## HTTP instead of HTTPS
 Hack to have OpenWISP work over http instead of https for dev:
