@@ -3,7 +3,8 @@
     opkg update
     opkg install openwisp-config-openssl
 
-* Delete /etc/config/{firewall,openvpn}
+* Delete /etc/config/{network,firewall,openvpn}
+  * Note: if you reboot, or if openwisp somehow fails, you'll have to restore /etc/config/network manually and reboot to get network connectivity again! Keep a copy somewhere...
 * Edit /etc/config/openwisp and set the base url, key and uuid
 * Run /etc/init.d/openwisp_config restart
 * Check that everything is well with logread and ifconfig (you should have a tun0 device)
