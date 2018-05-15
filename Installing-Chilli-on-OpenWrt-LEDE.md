@@ -14,17 +14,19 @@ If some weird issues arise, check the configuration first and restart if still n
 
 ## Example configuration
 
+A short configuration turning an OpenWrt device into a NAS.
+
 ```
 config chilli
-    option radiusserver1="r.ubrus.no"
-    option radiusserver2="r.ubrus.no"
-    option radiussecret="InnovationGarage2018"
-    option dhcpif="br-lan"
-    option uamserver="https://r.ubrus.no/login/cp/index.html"
-    option dns1="8.8.8.8"
-    option uamsecret="InnovationGarage2018"
-    option net="192.168.56.1/24"
-    option radiusnasid="nasid01"
+    option radiusserver1 "r.ubrus.no"
+    option radiusserver2 "r.ubrus.no"
+    option radiussecret "secret"
+    option dhcpif "br-lan"
+    option uamserver "https://r.ubrus.no/login/cp/index.html"
+    option dns1 "8.8.8.8"
+    option uamsecret "secret"
+    option net "192.168.56.1/24"
+    option radiusnasid "nasid01"
 ```
 
 ## Useful links
