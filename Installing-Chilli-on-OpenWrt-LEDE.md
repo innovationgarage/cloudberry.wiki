@@ -6,6 +6,8 @@ opkg install coova-chilli
 /etc/init.d/chilli stop
 # Do configuration changes
 /etc/init.d/chilli start
+# Check log for errors
+logread
 ```
 
 If some weird issues arise, check the configuration first and restart if still not resolved.
