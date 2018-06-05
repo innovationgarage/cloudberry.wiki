@@ -1,0 +1,5 @@
+# Hardware tricks
+
+To geth eth1 working:
+
+    opkg install kmod-usb-net-rtl8152
